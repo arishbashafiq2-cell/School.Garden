@@ -1,0 +1,6 @@
+record_id,moisture_pct,temp_c,days_since_water,humidity_pct,light,needs_water,split,predicted_needs_water
+P04_0031,37,29,3,71,partial_shade,1,test,0
+P04_0065,35,35,3,69,shade,1,test,0
+P04_0088,29,40,3,39,shade,1,test,0
+P04_0139,31,35,3,56,shade,1,test,0
+P04_0190,28,18,3,76,shade,0,test,1

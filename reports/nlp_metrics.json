@@ -1,0 +1,17 @@
+{
+    "accuracy": 0.9666666666666667,
+    "macro_f1": 0.9665831244778612,
+    "total_comments": 30,
+    "incorrect_predictions": 1,
+    "sentiment_distribution": {
+        "positive": 11,
+        "negative": 10,
+        "neutral": 9
+    },
+    "topic_distribution": {
+        "tools": 8,
+        "maintenance": 8,
+        "other": 8,
+        "watering": 6
+    }
+}

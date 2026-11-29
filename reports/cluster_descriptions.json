@@ -1,0 +1,20 @@
+{
+    "0":{
+        "moisture_pct":41.3333333333,
+        "temp_c":28.8311111111,
+        "days_since_water":0.8755555556,
+        "humidity_pct":48.1422222222
+    },
+    "1":{
+        "moisture_pct":34.9518072289,
+        "temp_c":29.6706827309,
+        "days_since_water":2.6064257028,
+        "humidity_pct":74.3413654618
+    },
+    "2":{
+        "moisture_pct":44.610619469,
+        "temp_c":28.5575221239,
+        "days_since_water":4.1769911504,
+        "humidity_pct":47.5707964602
+    }
+}

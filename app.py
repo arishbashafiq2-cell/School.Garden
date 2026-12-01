@@ -75,7 +75,7 @@ if not st.session_state.entered_garden:
             overflow-x: hidden;
         }
 
-        /* Center Card on the Page */
+        /* Center Card on the Page with Top Spacing */
         [data-testid="stMainBlockContainer"],
         .block-container {
             min-height: 100vh !important;
@@ -83,8 +83,7 @@ if not st.session_state.entered_garden:
             flex-direction: column !important;
             justify-content: center !important;
             align-items: center !important;
-            padding-top: 1rem !important;
-            padding-bottom: 1rem !important;
+            padding: 3.5rem 1rem 3rem 1rem !important;
         }
 
         .gate-leaves {
@@ -111,7 +110,7 @@ if not st.session_state.entered_garden:
             position: relative;
             z-index: 2;
             max-width: 780px;
-            margin: 0 auto;
+            margin: 1.5rem auto 0 auto;
             background: rgba(6, 78, 59, 0.55);
             backdrop-filter: blur(14px);
             border: 2px solid rgba(52, 211, 153, 0.45);

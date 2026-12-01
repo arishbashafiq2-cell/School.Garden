@@ -99,12 +99,12 @@ if not st.session_state.entered_garden:
             position: relative;
             z-index: 2;
             max-width: 780px;
-            margin: 3.5rem auto 1.5rem auto;
+            margin: 3.5rem auto 0 auto;
             background: rgba(6, 78, 59, 0.55);
             backdrop-filter: blur(14px);
             border: 2px solid rgba(52, 211, 153, 0.45);
             border-radius: 28px;
-            padding: 3rem 2.5rem;
+            padding: 3rem 2.5rem 6.5rem 2.5rem;
             text-align: center;
             animation: fadeScaleIn 0.8s ease-out, glowPulse 5s infinite ease-in-out;
         }
@@ -158,14 +158,17 @@ if not st.session_state.entered_garden:
             font-weight: 600;
         }
 
-        /* Center Enter Button Styling */
-        .stButton {
+        /* Center Enter Button Inside Card */
+        div[data-testid="stButton"] {
             display: flex;
             justify-content: center;
+            align-items: center;
+            width: 100%;
             position: relative;
             z-index: 3;
+            margin-top: -5.4rem;
         }
-        .stButton > button {
+        div[data-testid="stButton"] > button {
             background: linear-gradient(135deg, #10b981 0%, #34d399 100%) !important;
             color: #022c22 !important;
             border: none !important;
@@ -175,12 +178,13 @@ if not st.session_state.entered_garden:
             font-weight: 800 !important;
             box-shadow: 0 10px 28px rgba(16, 185, 129, 0.45) !important;
             transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+            margin: 0 auto !important;
         }
-        .stButton > button:hover {
+        div[data-testid="stButton"] > button:hover {
             transform: translateY(-4px) scale(1.03) !important;
             box-shadow: 0 16px 36px rgba(52, 211, 153, 0.65) !important;
         }
-        .stButton > button p {
+        div[data-testid="stButton"] > button p {
             color: #022c22 !important;
             font-size: 1.15rem !important;
             font-weight: 800 !important;
@@ -214,6 +218,7 @@ if not st.session_state.entered_garden:
 
     st.button("🚪 Open Garden Gate & Enter Studio →", on_click=enter_studio)
     st.stop()
+
 
 # ==============================================================================
 # 2. MAIN STUDIO DASHBOARD (UNCHANGED 5-TAB APP + CONTINUOUS MARQUEE + THEME)

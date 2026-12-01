@@ -75,6 +75,18 @@ if not st.session_state.entered_garden:
             overflow-x: hidden;
         }
 
+        /* Center Card on the Page */
+        [data-testid="stMainBlockContainer"],
+        .block-container {
+            min-height: 100vh !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+            align-items: center !important;
+            padding-top: 1rem !important;
+            padding-bottom: 1rem !important;
+        }
+
         .gate-leaves {
             position: fixed;
             top: 0; left: 0; width: 100vw; height: 100vh;
@@ -99,7 +111,7 @@ if not st.session_state.entered_garden:
             position: relative;
             z-index: 2;
             max-width: 780px;
-            margin: 3.5rem auto 0 auto;
+            margin: 0 auto;
             background: rgba(6, 78, 59, 0.55);
             backdrop-filter: blur(14px);
             border: 2px solid rgba(52, 211, 153, 0.45);
@@ -224,6 +236,7 @@ if not st.session_state.entered_garden:
 
     st.button("🚪 Open Garden Gate & Enter Studio →", on_click=enter_studio)
     st.stop()
+
 
 
 # ==============================================================================

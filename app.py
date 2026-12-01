@@ -90,27 +90,32 @@ if not st.session_state.entered_gate:
         .gl-4 { left: 68%; animation-duration: 16s; animation-delay: 1s; font-size: 1.8rem; }
         .gl-5 { left: 85%; animation-duration: 14s; animation-delay: 3s; }
 
-        /* Center Gate Card */
+    
+        /* Animated Center Gate Card */
         .gate-wrapper {
             position: relative;
             z-index: 2;
-            max-width: 720px;
+            max-width: 730px;
             margin: 5vh auto 2rem auto;
-            background: rgba(255, 255, 255, 0.96);
-            border-radius: 28px;
-            padding: 3rem 2.5rem;
+            background: linear-gradient(-45deg, #ffffff, #ecfdf5, #d1fae5, #f0fdf4);
+            background-size: 300% 300%;
+            border-radius: 30px;
+            padding: 3.1rem 2.6rem;
             text-align: center;
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
-            border: 2px solid rgba(167, 243, 208, 0.8);
-            animation: gateAppear 0.7s ease-out;
+            border: 3px solid #10b981;
+            animation: gateAppear 0.7s ease-out, cardBgShift 8s ease infinite, borderGlowPulse 3.5s ease-in-out infinite;
+            transition: transform 0.3s ease;
+        }
+        .gate-wrapper:hover {
+            transform: translateY(-6px);
         }
         .gate-scenery {
-            font-size: 3.4rem;
-            margin-bottom: 0.6rem;
+            font-size: 3.5rem;
+            margin-bottom: 0.7rem;
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 14px;
+            gap: 16px;
         }
         .tree-sway {
             display: inline-block;
@@ -118,16 +123,17 @@ if not st.session_state.entered_gate:
         }
         .gate-pill {
             display: inline-block;
-            background: #ecfdf5;
+            background: rgba(255, 255, 255, 0.85);
             color: #065f46;
-            border: 1px solid #a7f3d0;
-            padding: 6px 16px;
+            border: 1.5px solid #34d399;
+            padding: 6px 18px;
             border-radius: 999px;
             font-size: 0.82rem;
             font-weight: 800;
             letter-spacing: 0.6px;
             text-transform: uppercase;
             margin-bottom: 1rem;
+            box-shadow: 0 4px 10px rgba(16, 185, 129, 0.15);
         }
         .gate-title {
             color: #064e3b !important;
@@ -137,7 +143,7 @@ if not st.session_state.entered_gate:
             line-height: 1.2;
         }
         .gate-desc {
-            color: #334155 !important;
+            color: #1e293b !important;
             font-size: 1.05rem;
             line-height: 1.6;
             margin: 0 auto 1.6rem auto;
@@ -151,30 +157,36 @@ if not st.session_state.entered_gate:
             margin-bottom: 2rem;
         }
         .gate-tag {
-            background: #f0fdf4;
+            background: rgba(255, 255, 255, 0.9);
             color: #047857;
-            padding: 7px 14px;
+            padding: 8px 15px;
             border-radius: 12px;
             font-size: 0.86rem;
             font-weight: 700;
-            border: 1px solid #d1fae5;
+            border: 1px solid #6ee7b7;
+            box-shadow: 0 3px 8px rgba(6, 95, 70, 0.08);
+            transition: transform 0.2s ease;
+        }
+        .gate-tag:hover {
+            transform: translateY(-2px);
         }
 
         /* Centered Enter Button Inside Card */
         .gate-enter-btn {
             display: inline-block;
-            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+            background: linear-gradient(135deg, #047857 0%, #10b981 100%);
             color: #ffffff !important;
             text-decoration: none !important;
             font-size: 1.12rem;
             font-weight: 800;
-            padding: 0.95rem 2.4rem;
+            padding: 1rem 2.5rem;
             border-radius: 16px;
+            border: 2px solid #a7f3d0;
             animation: btnPulse 2.5s infinite ease-in-out;
-            transition: transform 0.2s ease;
+            transition: transform 0.25s ease;
         }
         .gate-enter-btn:hover {
-            transform: translateY(-3px) scale(1.02);
+            transform: translateY(-3px) scale(1.03);
             color: #ffffff !important;
         }
     </style>

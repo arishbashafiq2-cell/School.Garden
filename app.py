@@ -40,7 +40,7 @@ def back_to_gate():
 if not st.session_state.entered_garden:
     st.markdown("""
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+        @import url('https://googleapis.com');
 
         @keyframes swayTree {
             0%, 100% { transform: rotate(-2deg) scale(1); }
@@ -159,14 +159,21 @@ if not st.session_state.entered_garden:
         }
 
         /* Center Enter Button Inside Card */
-        div[data-testid="stButton"] {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 100%;
-            position: relative;
-            z-index: 3;
-            margin-top: -5.4rem;
+        div[data-testid="stElementContainer"]:has(div[data-testid="stButton"]),
+        div.element-container:has(div.stButton) {
+            width: 100% !important;
+            display: flex !important;
+            justify-content: center !important;
+            position: relative !important;
+            z-index: 3 !important;
+            margin-top: -5.4rem !important;
+        }
+        div[data-testid="stButton"],
+        div.stButton {
+            width: auto !important;
+            display: flex !important;
+            justify-content: center !important;
+            margin: 0 auto !important;
         }
         div[data-testid="stButton"] > button {
             background: linear-gradient(135deg, #10b981 0%, #34d399 100%) !important;
@@ -178,7 +185,6 @@ if not st.session_state.entered_garden:
             font-weight: 800 !important;
             box-shadow: 0 10px 28px rgba(16, 185, 129, 0.45) !important;
             transition: transform 0.25s ease, box-shadow 0.25s ease !important;
-            margin: 0 auto !important;
         }
         div[data-testid="stButton"] > button:hover {
             transform: translateY(-4px) scale(1.03) !important;

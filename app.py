@@ -242,7 +242,7 @@ if not st.session_state.entered_garden:
     <div class="gate-card">
         <div class="garden-arch">🌳🌿🏡🌿🌲</div><br>
         <div class="gate-pill">✨ Smart Botanical & Eco-Irrigation Gate</div>
-        <h1 class="gate-title">Welcome to AgriSense<br>School Garden Studio</h1>
+        <h1 class="gate-title">Welcome to AgriSense<br>School Garden</h1>
         <p class="gate-desc">
             Step inside our AI-powered school garden assistant. Monitor soil moisture, explore micro-climate clusters, scan plant leaves for health, and review volunteer insights.
         </p>

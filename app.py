@@ -255,12 +255,12 @@ if not st.session_state.entered_garden:
     </div>
     """, unsafe_allow_html=True)
 
-    st.button("🚪 Open Garden Gate & Enter Studio →", on_click=enter_studio)
+    st.button("🚪 Open Garden Gate & Enter →", on_click=enter_studio)
     st.stop()
 
 
 # ==============================================================================
-# 2. MAIN PRO STUDIO DASHBOARD
+# 2. MAIN PRO DASHBOARD
 # ==============================================================================
 is_dark = st.session_state.theme_mode == "dark"
 

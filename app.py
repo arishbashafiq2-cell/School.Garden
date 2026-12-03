@@ -830,7 +830,7 @@ def analyze_general_leaf_health(pil_img):
 st.markdown("""
 <div class="agritech-hero">
     <div class="agritech-badge">✨ Intelligent Botanical & Irrigation Platform • Pro Edition</div>
-    <h1><span class="leaf-anim">🌱</span> AgriSense School Garden Studio</h1>
+    <h1><span class="leaf-anim">🌱</span> AgriSense School Garden</h1>
     <p>Precision Soil Watering Intelligence • Micro-Climate Profiling • Universal Leaf Diagnostics • Volunteer Insights</p>
 </div>
 """, unsafe_allow_html=True)
